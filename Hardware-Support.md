@@ -13,7 +13,7 @@ The XBox 360's Xenon CPU could also be an interesting target, although it's nece
 
 If possible, we should be able to build Orion on any system running Linux (the project has been built on Debian/Ubuntu, and Fedora, at least), or FreeBSD.
 
-# Intel x86
+## Intel x86
 
 Orion has a basic level of support for 32-bit x86 machines (the [Enryo project](https://github.com/vmlemon/pistachio) (a predecessor, also based on Pistachio) could actually boot into a userland application), if the kernel is built with an old compiler, and an old version of GRUB is used, to boot it; and, the 64-bit version will at least build, although there are problems with MultiBoot, that prevents it from successfully booting into userland.
 

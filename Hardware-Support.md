@@ -1,6 +1,20 @@
-In time, Orion should support multiple hardware platforms, based on both x86, and PowerPC, using a combination of existing code, inherited from the L4Ka::Pistachio project, new code, and code ported from other projects. 
+In time, Orion should support multiple hardware platforms, based on both x86, and PowerPC (the Focus Architectures), using a combination of existing code, inherited from the L4Ka::Pistachio project, new code, and code ported from other projects, as well as other platforms, that may be of interest to users (the Bonus Architectures). 
 
 Because the codebase is old, in places, and undergoing renovation, not every hardware target that we intend to support is either functional, or capable of compiling, right now.
+
+# Bonus Architectures
+
+In the ``` NICTA_Pistachio_Mainline_FCL ``` branch, work is underway to integrate modifications from NICTA::Pistachio-embedded, that added support for DEC Alpha, ARM, MIPS64, and Itanium architectures, as well as a redesigned x86 port (called "IA32", in their code), to create a unified development stream of L4Ka::Pistachio, that takes advantage of engineering effort made over the course of several years, that didn't make it back into the main, public L4Ka::Pistachio repository.  
+
+These additional hardware platforms (excluding x86) are considered Bonus Architectures, as whilst it would be nice to support them, to give new options to their users, we currently haven't got access to implementations of them, along with the toolchains, and enabling software, in order to bootstrap, and maintain them, at present.
+
+These are maintained on a best-effort basis, and aren't guaranteed to work, but as a general rule, won't be purged from the codebase, as they provide a useful framework for maintaining portability, and useful historical information.
+
+# Focus Architectures
+
+Focus architectures receive the most support from Orion, as working hardware, and emulation is available within the project, and the code is primarily built on, and for them.
+
+Currently, because of the aforementioned unification work, these don't currently build, and function reliably, unlike their ancestor repositories, although we're rapidly making progress on getting them to meet, and exceed the functionality expected.
 
 ## PowerPC
 The codebase has vestigial support for 32-bit, and 64-bit PowerPC machines (at least for G5/PPC970, POWER3, and POWER4, PPC440/750/604, 44X Embedded, BlueGene/P, and AMCC Ebony), as provided, but at present, not all of these targets can build, and it's unknown as to if they'd even still be functional, if they do. Open Firmware support is also present.

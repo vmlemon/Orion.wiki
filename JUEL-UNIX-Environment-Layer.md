@@ -102,3 +102,5 @@ In Linux, with the GNU userland, this process is handled by the kernel, in conju
 
 # Additional Information
 * The [Program Library HOWTO](http://tldp.org/HOWTO/Program-Library-HOWTO/index.html), at The Linux Documentation Project has extensive information on the processes of creating, loading, and loading shared objects, under Linux
+* The "[How programs get run](https://lwn.net/Articles/630727/)" article, at Linux Weekly News may also be interesting
+* FreeBSD's AMD64 Linux [```sysvec```](https://github.com/freebsd/freebsd/blob/master/sys/amd64/linux/linux_sysvec.c) implementation

@@ -3,7 +3,7 @@ JUEL is a binary compatibility layer, and a set of libraries, and other componen
 
 JUEL itself does not aim to provide direct source compatibility with existing applications, although ```liblinux``` provides emulations of various Linux-specific functionality, but a concurrent goal is to implement POSIX support (and, API extensions for other platforms), in a pervasive manner, in other parts of Orion, where it aids portability.
 
-A similar concept has been implemented in Solaris, FreeBSD, NetBSD, Windows 10, and LynxOS, previously.
+A similar concept has been implemented in Solaris, [FreeBSD](https://www.freebsd.org/doc/en/articles/linux-emulation/), [NetBSD](https://www.netbsd.org/docs/compat.html), [Windows 10](https://devblogs.microsoft.com/commandline/learn-about-windows-console-and-windows-subsystem-for-linux-wsl/), and LynxOS, previously.
 
 ## About The Name?
 The name "JUEL" was initially contrived as an acronym of "_Just Use Enough Linux_" (referring to the primary ambition of being able to reuse various versions of the GNU toolchain, under Orion, without having to maintain full virtual machines, or Docker images of various different Linux distributions, and compiler versions).

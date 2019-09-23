@@ -23,6 +23,8 @@ The codebase has vestigial support for 32-bit, and 64-bit PowerPC machines (at l
 
 Ideally, we would fix up as many of these, as possible, at least to make them compile, but we can't easily obtain every piece of hardware that was supported by upstream Pistachio.
 
+As part of the NICTA::Pistachio-embedded convergence initiative, many modifications were backported (some of which have temporarily introduced regressions, that we're working to resolve), to add hardware support, and features; support for compiling on Fedora, on POWER8 machines (in big-endian mode) was added; and, work is underway to unify redundant code supporting programmable interrupt controllers, Open Firmware support, and CPU variant detection, where possible, to simplify future maintenance.
+
 The ambition of this project is to add at least support for new POWER8, and POWER9 machines (e.g. pSeries (we have access to QEMU's emulation, and [MiniCloud](https://minicloud.parqtec.unicamp.br/)), and Raptor Talos II), Cell (e.g. the Sony PlayStation 3 - the project already has a CECHL03 "fat NOR" model, running Rebug), and Broadway (Nintendo Wii - the project currently has one), and likely PowerPC Macintosh, and Amiga machines. 
 
 The XBox 360's Xenon CPU could also be an interesting target, although it's necessary to do hardware modifications, in order to boot unsigned code on it, which makes it less desirable as a porting/build target.

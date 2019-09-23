@@ -4,7 +4,9 @@ Because the codebase is old, in places, and undergoing renovation, not every har
 
 # Bonus Architectures
 
-In the ``` NICTA_Pistachio_Mainline_FCL ``` branch, work is underway to integrate modifications from NICTA::Pistachio-embedded, that added support for DEC Alpha, ARM, MIPS64, and Itanium architectures, as well as a redesigned x86 port (called "IA32", in their code), to create a unified development stream of L4Ka::Pistachio, that takes advantage of engineering effort made over the course of several years, that didn't make it back into the main, public L4Ka::Pistachio repository.  
+In the ``` NICTA_Pistachio_Mainline_FCL ``` branch, initial work was undertaken to integrate the modifications from NICTA::Pistachio-embedded, that added support for DEC Alpha, ARM, MIPS64, SPARC64, and Itanium architectures, as well as a redesigned x86 port (called "IA32", in their code), and additional hardware products, to create a unified development stream of L4Ka::Pistachio, that takes advantage of engineering effort made over the course of several years, that didn't make it back into the main, public L4Ka::Pistachio repository.  
+
+This branch was merged back into the ```master``` branch, although the NICTA version of the x86 code is not actively being used, as it potentially introduces regressions, and the new architectures, and boards aren't currently integrated into the main kernel build system.
 
 These additional hardware platforms (excluding x86) are considered Bonus Architectures, as whilst it would be nice to support them, to give new options to their users, we currently haven't got access to implementations of them, along with the toolchains, and enabling software, in order to bootstrap, and maintain them, at present.
 

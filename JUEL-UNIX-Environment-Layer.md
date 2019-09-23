@@ -5,6 +5,10 @@ JUEL itself does not aim to provide direct source compatibility with existing ap
 
 A similar concept has been implemented in Solaris, [FreeBSD](https://www.freebsd.org/doc/en/articles/linux-emulation/), [NetBSD](https://www.netbsd.org/docs/compat.html), [Windows 10](https://devblogs.microsoft.com/commandline/learn-about-windows-console-and-windows-subsystem-for-linux-wsl/), and LynxOS, previously.
 
+## Status
+
+The current status is that a subset of POSIX/UNIX API functions, and headers have been implemented, based on code from FreeBSD, and new glue code to interface with L4 APIs, so some third-party code will at least partially-compile (tested with Sony's CLEFIA reference implementation (fully-compiles, but untested), V2Linux (itself an implementation of the VxWorks API surface, on Linux - much of which compiles, barring code depending on ```malloc()```/```free()```, and POSIX Threads/Semaphores), CacheLineSize, MojoELF, and SQLite), but as of writing, POSIX Threads/Semaphores, ```malloc()```/```free()```, BSD sockets/STREAMS, and ELF loading are all undergoing implementation, so functionality depending on them will likely fail to compile, and run. 
+
 ## About The Name?
 The name "JUEL" was initially contrived as an acronym of "_Just Use Enough Linux_" (referring to the primary ambition of being able to reuse various versions of the GNU toolchain, under Orion, without having to maintain full virtual machines, or Docker images of various different Linux distributions, and compiler versions).
 

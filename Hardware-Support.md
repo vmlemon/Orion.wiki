@@ -31,6 +31,12 @@ The XBox 360's Xenon CPU could also be an interesting target, although it's nece
 
 If possible, we should be able to build Orion on any system running Linux (the project has been built on Debian/Ubuntu, and Fedora, at least), or FreeBSD.
 
+### Endianness
+
+Currently, Orion assumes that PowerPC machines run in Big Endian mode, and no support for Little Endian mode was ever added to the L4Ka::Pistachio codebase, since historically, only a handful of 32-bit systems (running PReP ports of Windows NT, and Solaris) ever defaulted to Little Endian mode, and some CPUs (e.g. the 970/G5 cores) don't implement support for it, at all.
+
+However, with the advent of POWER9-based systems, IBM encourage adoption of Little Endian mode, to ease porting from x86, which seems to be mutually-exclusive, at compile-time (and, most likely, at runtime), so we would need to refactor carefully, if we wish to support both endianness modes, in the future.
+
 ## Intel x86
 
 Orion has a basic level of support for 32-bit x86 machines (the [Enryo project](https://github.com/vmlemon/pistachio) (a predecessor, also based on Pistachio) could actually boot into a userland application), if the kernel is built with an old compiler, and an old version of GRUB is used, to boot it; and, the 64-bit version will at least build, although there are problems with MultiBoot, that prevents it from successfully booting into userland.

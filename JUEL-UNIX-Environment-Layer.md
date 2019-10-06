@@ -11,7 +11,7 @@ The current status is that a subset of POSIX/UNIX API functions, and headers hav
 
 This code surface was tested against:
 * Sony's CLEFIA reference implementation (fully-compiles, but runtime is untested)
-* V2Linux (itself an implementation of the VxWorks API surface, on Linux - much of which compiles, barring code depending on ```malloc()```/```free()```, and POSIX Threads/Semaphores)
+* V2Linux (itself an implementation of the VxWorks API surface, on Linux - much of which compiles, barring code depending on POSIX Threads/Semaphores)
 * CacheLineSize, MojoELF, and SQLite will partially-compile, although linking fails, due to missing functionality
 
 Currently, POSIX Threads/Semaphores, BSD sockets/STREAMS, and ELF loading are all undergoing implementation, so functionality depending on them will likely fail to compile, and run. 

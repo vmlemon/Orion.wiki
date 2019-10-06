@@ -7,14 +7,14 @@ A similar concept has been implemented in Solaris, [FreeBSD](https://www.freebsd
 
 ## Status
 
-The current status is that a subset of POSIX/UNIX API functions, and headers have been implemented, based on code from FreeBSD, and new glue code to interface with L4 APIs, so some third-party code will at least partially-compile.
+The current status is that a subset of POSIX/UNIX API functions, and headers have been implemented, based on code from FreeBSD/Mach, and new glue code to interface with L4 APIs, so some third-party code will at least partially-compile.
 
 This code surface was tested against:
 * Sony's CLEFIA reference implementation (fully-compiles, but runtime is untested)
 * V2Linux (itself an implementation of the VxWorks API surface, on Linux - much of which compiles, barring code depending on ```malloc()```/```free()```, and POSIX Threads/Semaphores)
 * CacheLineSize, MojoELF, and SQLite will partially-compile, although linking fails, due to missing functionality
 
-Currently, POSIX Threads/Semaphores, ```malloc()```/```free()```, BSD sockets/STREAMS, and ELF loading are all undergoing implementation, so functionality depending on them will likely fail to compile, and run. 
+Currently, POSIX Threads/Semaphores, BSD sockets/STREAMS, and ELF loading are all undergoing implementation, so functionality depending on them will likely fail to compile, and run. 
 
 ## About The Name?
 The name "JUEL" was initially contrived as an acronym of "_Just Use Enough Linux_" (referring to the primary ambition of being able to reuse various versions of the GNU toolchain, under Orion, without having to maintain full virtual machines, or Docker images of various different Linux distributions, and compiler versions).

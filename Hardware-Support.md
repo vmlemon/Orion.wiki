@@ -41,9 +41,7 @@ However, with the advent of POWER9-based systems, IBM encourage adoption of Litt
 
 Orion has a basic level of support for 32-bit x86 machines (the [Enryo project](https://github.com/vmlemon/pistachio) (a predecessor, also based on Pistachio) could actually boot into a userland application), if the kernel is built with an old compiler, and an old version of GRUB is used, to boot it; and, the 64-bit version will at least build, although there are problems with MultiBoot, that prevents it from successfully booting into userland.
 
-A handful of hardware peripherals (serial, and RTC) are known to be working, and Enryo had a rudimentary, polling-based keyboard driver, in its libio, which might be useful, for Orion. That project also had a working malloc implementation, based on liballoc. 
-
-(For Orion, the plan is to to use nedmalloc, which exposes a similar API, and implementation hooks, but has a more efficient implementation - but, we could pull in Enryo's malloc implementation, as an interim measure).
+A handful of hardware peripherals (serial, and RTC) are known to be working, and Enryo had a rudimentary, polling-based keyboard driver, in its ```libio```, which might be useful, for Orion. That project also had a working ```malloc()``` implementation, based on ```liballoc```, which has also been integrated into Orion, as an interim measure, until we can properly switch to ```nedmalloc``` (which exposes a similar API, and implementation hooks, but has a more efficient implementation).
 
 There is also a little code related to EFI, in the repository, but it is unknown if this even works, since it never gets built, and the build system isn't connected to it, at present. 
 

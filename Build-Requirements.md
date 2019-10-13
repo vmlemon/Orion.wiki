@@ -11,3 +11,12 @@ To build Orion, on a new FreeBSD installation, it is necessary to install AutoMa
 Python 3.0 is not supported, as noted, earlier.
 
 At this time, the default BSD Make cannot be used to build Orion, and the Makefiles require several BASH-specific features, in order to work, but the GCC 9.0 toolchain will now begin to build the kernel, on x86-64 systems.
+
+## Cross-compilation for 64-bit PowerPC
+A fairly-old version (6.4.0) of a 64-bit PowerPC-targetted, GCC-based cross-compiler is available, from the FreeBSD Packages Collection, which can begin compiling the kernel, on a x86-64 (virtual) machine, and may be an interesting avenue to explore, for working on the PowerPC codebase, without access to PowerPC hardware, for some contributors.
+
+This toolchain is available in the ```powerpc64-gcc``` package, and will be used, if the ```PowerPC-64``` ```Basic Architecture``` is enabled, in ```gmake menuconfig```.
+
+The 64-bit compiler doesn't currently work properly, with the 32-bit PowerPC codebase, due to unsupported options, although it will seem to build, and a handful of ```ELF 64-bit MSB relocatable, 64-bit PowerPC or cisco 7500, version 1 (FreeBSD), not stripped``` binaries, which are incompatible with 32-bit CPUs will be generated.
+
+

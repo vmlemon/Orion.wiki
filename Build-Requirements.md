@@ -5,7 +5,7 @@ As an experiment, the ```2to3``` utility was run on the code in ```contrib/cml2`
 
 It was also necessary to use VIM's ```:retab```, and ```:retab!``` commands, to correct indentation - since this is non-invasive, and improves the quality, it was integrated into the master branch.
 
-# FreeBSD
+# FreeBSD 12.0 (x86-64)
 To build Orion, on a new FreeBSD installation, it is necessary to install AutoMake, AutoConf, BASH, GCC, GMake, Git, and Python 2.7, and their dependencies. Using ```pkg install``` will provide binary versions of these, with their dependencies resolved. 
 
 Python 3.0 is not supported, as noted, earlier.
@@ -19,4 +19,8 @@ This toolchain is available in the ```powerpc64-gcc``` package, and will be used
 
 The 64-bit compiler doesn't currently work properly, with the 32-bit PowerPC codebase, due to unsupported options, although it will seem to build, and a handful of ```ELF 64-bit MSB relocatable, 64-bit PowerPC or cisco 7500, version 1 (FreeBSD), not stripped``` binaries, which are incompatible with 32-bit CPUs will be generated.
 
+# Ubuntu Linux 19.04 (x86-64)
 
+Presently, Orion is developed on an x86-64 machine, using Ubuntu 19.04, GCC 8.3.0, and Python 2.7.16, which is higher than the versions used by original Pistachio developers, although this works for building the entirety of the userland (barring ```user/apps/bench/pingpong```, which has always failed to link, with ```ld: -f may not be used without -shared```, although we don't intend to use it), and much of the kernel will compile, and link, ignoring regressions introduced during the course of development. 
+
+A "native" cross-compiler is not currently used, with this configuration, and cross-compilers to other architectures have not been tested, under Ubuntu.

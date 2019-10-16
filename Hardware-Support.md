@@ -2,6 +2,9 @@ In time, Orion should support multiple hardware platforms, based on both x86, an
 
 Because the codebase is old, in places, and undergoing renovation, not every hardware target that we intend to support is either functional, or capable of compiling, right now.
 
+# Orion/E
+As an interim measure, the Orion/E product combines the Orion, and Enryo codebases (original L4Ka::Pistachio, with several community enhancements, and additional changes, that ran a different userland), so that the Orion userland can be ran on an enhanced Enryo kernel, containing some backported fixes (but not all of the NICTA contributions), on x86-64 systems. This also enables untested support for Extensible Firmware Interface image building.
+
 # Bonus Architectures
 
 In the ``` NICTA_Pistachio_Mainline_FCL ``` branch, initial work was undertaken to integrate the modifications from NICTA::Pistachio-embedded, that added support for DEC Alpha, ARM, MIPS64, SPARC64, and Itanium architectures, as well as a redesigned x86 port (called "IA32", in their code), and additional hardware products, to create a unified development stream of L4Ka::Pistachio, that takes advantage of engineering effort made over the course of several years, that didn't make it back into the main, public L4Ka::Pistachio repository.  

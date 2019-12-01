@@ -17,7 +17,9 @@ These are maintained on a best-effort basis, and aren't guaranteed to work, but 
 
 ## ARM
 
-Code from the NICTA::Pistachio codebase, supporting some ARM architecture devices was imported, and needs backporting, to the Orion/E kernel tree, but there are currently no plans to make ARM a first-class, supported architecture, at this time. We do, however have access to a Raspberry Pi Model B, and an OMAP3530 Evaluation Module.
+Code from the NICTA::Pistachio codebase, supporting some ARM architecture devices was imported, and needs backporting, to the Orion/E kernel tree, but there are currently no plans to make ARM a first-class, supported architecture, at this time. 
+
+We do, however have access to a Raspberry Pi Model B, and an OMAP3530 Evaluation Module.
 
 # Focus Architectures
 

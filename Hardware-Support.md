@@ -30,7 +30,9 @@ As part of the NICTA::Pistachio-embedded convergence initiative, many modificati
 
 The ambition of this project is to add at least support for new POWER8, and POWER9 machines (e.g. pSeries (we have access to QEMU's emulation, and [MiniCloud](https://minicloud.parqtec.unicamp.br/)), and Raptor Talos II), Cell (e.g. the Sony PlayStation 3 - the project already has a CECHL03 "fat NOR" model, running Rebug), and Espresso/Broadway (Nintendo Wii U/Wii - the project currently has one of each), and likely PowerPC Macintosh, and Amiga machines. 
 
-The XBox 360's Xenon CPU could also be an interesting target, although it's necessary to do hardware modifications, in order to boot unsigned code on it, which makes it less desirable as a porting/build target.
+The XBox 360's Xenon CPU could also be an interesting target, although it's necessary to do hardware modifications, in order to boot unsigned code on it, which makes it less desirable as a porting/build target. (One of these, along with the modchip, necessary to glitch the CPU, in order to run unsigned code, is available, within the project).
+
+With work, it could be possible to support PowerPC 604e, and earlier CPUs, and the PReP specification, depending on availability of documentation, as we now have a Motorola PowerStack BlackHawk board, and power supply unit available.
 
 If possible, we should be able to build Orion on any system running Linux (the project has been built on Debian/Ubuntu, and Fedora, at least), or FreeBSD.
 

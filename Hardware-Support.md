@@ -15,6 +15,10 @@ These additional hardware platforms (excluding x86) are considered Bonus Archite
 
 These are maintained on a best-effort basis, and aren't guaranteed to work, but as a general rule, won't be purged from the codebase, as they provide a useful framework for maintaining portability, and useful historical information.
 
+## ARM
+
+Code from the NICTA::Pistachio codebase, supporting some ARM architecture devices was imported, and needs backporting, to the Orion/E kernel tree, but there are currently no plans to make ARM a first-class, supported architecture, at this time. We do, however have access to a Raspberry Pi Model B, and an OMAP3530 Evaluation Module.
+
 # Focus Architectures
 
 Focus architectures receive the most support from Orion, as working hardware, and emulation is available within the project, and the code is primarily built on, and for them.
